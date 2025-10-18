@@ -3,5 +3,6 @@
 using namespace std;
 
 int main() {
-  cout << "Hello world" << endln;
+  string name = "Imad";
+  cout << "Hello, " << name << endln;
 }
