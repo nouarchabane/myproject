@@ -4,5 +4,5 @@ using namespace std;
 
 int main() {
   string name = "Imad";
-  cout << "Hello, " << name << endln;
+  cout << "Hello, " << name << endl;
 }
